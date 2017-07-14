@@ -1,6 +1,6 @@
 # Téléchargez nos guides.
 ## Hiverner son **moteur** ou entretenir **sa remorque**, etc. 
-Nous vous assistons dans **l'entretien** de votre bateau et du matériel.
+Nous vous assistons, tout au long de l'année dans **l'entretien** de votre bateau et de son matériel.
 ## Mettre à l'eau, réussir ses sorties, etc.
 Vous trouvez dans nos guides de navigation une check-list et **nos conseils** pour chaque étape de votre sortie.
 ## Communiquer en mer.
