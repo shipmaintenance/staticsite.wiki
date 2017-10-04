@@ -1,2 +1,0 @@
-# Racontez-nous vos péripéties.
-Bertrand, Mikaël et Pierre-Jean ont beaucoup appris de leurs **erreurs** en navigation.  Ces expériences parfois douloureuses, ils veulent la partager avec vous pour qu'elles ne se reproduisent pas.  Comme eux, partagez vos aventures avec la communauté de my noteboat et ils pourrons en faire **profiter** les autres en publiant vos bonnes actions dans les guides.
